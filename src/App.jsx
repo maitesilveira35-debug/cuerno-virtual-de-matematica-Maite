@@ -11,6 +11,7 @@ import Tema3 from "./pages/Tema3";
 import Tema4 from "./pages/Tema4";
 import Tema5 from "./pages/Tema5";
 import Tema6 from "./pages/Tema6";
+import Tema7 from './pages/Tema7';
 
 function App() {
    return (
@@ -26,6 +27,7 @@ function App() {
                <Route path="/tema4" element={<Tema4 />} />
                <Route path="/tema5" element={<Tema5 />} />
                <Route path="/tema6" element={<Tema6 />} />
+               <Route path="/tema7" element={<Tema7 />} />
             </Routes>
          </div>
       </BrowserRouter>

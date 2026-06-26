@@ -36,6 +36,9 @@ function Navbar() {
                <Link className="nav-link mx-2" to="/tema6">
                   <i>Inec. Racionales</i>
                </Link>
+            <Link className="nav-link" to="/tema7">
+  GeoGebra
+</Link>
             </div>
          </div>
       </nav>
