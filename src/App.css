@@ -1,0 +1,346 @@
+.counter {
+   font-size: 16px;
+   padding: 5px 10px;
+   border-radius: 5px;
+   color: var(--accent);
+   background: var(--accent-bg);
+   border: 2px solid transparent;
+   transition: border-color 0.3s;
+   margin-bottom: 24px;
+
+   &:hover {
+      border-color: var(--accent-border);
+   }
+   &:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+   }
+}
+
+.hero {
+   position: relative;
+
+   .base,
+   .framework,
+   .vite {
+      inset-inline: 0;
+      margin: 0 auto;
+   }
+
+   .base {
+      width: 170px;
+      position: relative;
+      z-index: 0;
+   }
+
+   .framework,
+   .vite {
+      position: absolute;
+   }
+
+   .framework {
+      z-index: 1;
+      top: 34px;
+      height: 28px;
+      transform: perspective(2000px) rotateZ(300deg) rotateX(44deg)
+         rotateY(39deg) scale(1.4);
+   }
+
+   .vite {
+      z-index: 0;
+      top: 107px;
+      height: 26px;
+      width: auto;
+      transform: perspective(2000px) rotateZ(300deg) rotateX(40deg)
+         rotateY(39deg) scale(0.8);
+   }
+}
+
+#center {
+   display: flex;
+   flex-direction: column;
+   gap: 25px;
+   place-content: center;
+   place-items: center;
+   flex-grow: 1;
+
+   @media (max-width: 1024px) {
+      padding: 32px 20px 24px;
+      gap: 18px;
+   }
+}
+
+#next-steps {
+   display: flex;
+   border-top: 1px solid var(--border);
+   text-align: left;
+
+   & > div {
+      flex: 1 1 0;
+      padding: 32px;
+      @media (max-width: 1024px) {
+         padding: 24px 20px;
+      }
+   }
+
+   .icon {
+      margin-bottom: 16px;
+      width: 22px;
+      height: 22px;
+   }
+
+   @media (max-width: 1024px) {
+      flex-direction: column;
+      text-align: center;
+   }
+}
+
+#docs {
+   border-right: 1px solid var(--border);
+
+   @media (max-width: 1024px) {
+      border-right: none;
+      border-bottom: 1px solid var(--border);
+   }
+}
+
+#next-steps ul {
+   list-style: none;
+   padding: 0;
+   display: flex;
+   gap: 8px;
+   margin: 32px 0 0;
+
+   .logo {
+      height: 18px;
+   }
+
+   a {
+      color: var(--text-h);
+      font-size: 16px;
+      border-radius: 6px;
+      background: var(--social-bg);
+      display: flex;
+      padding: 6px 12px;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      transition: box-shadow 0.3s;
+
+      &:hover {
+         box-shadow: var(--shadow);
+      }
+      .button-icon {
+         height: 18px;
+         width: 18px;
+      }
+   }
+
+   @media (max-width: 1024px) {
+      margin-top: 20px;
+      flex-wrap: wrap;
+      justify-content: center;
+
+      li {
+         flex: 1 1 calc(50% - 8px);
+      }
+
+      a {
+         width: 100%;
+         justify-content: center;
+         box-sizing: border-box;
+      }
+   }
+}
+
+#spacer {
+   height: 88px;
+   border-top: 1px solid var(--border);
+   @media (max-width: 1024px) {
+      height: 48px;
+   }
+}
+
+.ticks {
+   position: relative;
+   width: 100%;
+
+   &::before,
+   &::after {
+      content: "";
+      position: absolute;
+      top: -4.5px;
+      border: 5px solid transparent;
+   }
+
+   &::before {
+      left: 0;
+      border-left-color: var(--border);
+   }
+   &::after {
+      right: 0;
+      border-right-color: var(--border);
+   }
+}
+.bg-bordo {
+   background-color: #800020 !important;
+}
+
+nav.navbar.bg-bordo {
+   background-color: #800020 !important;
+}
+
+.italic-title {
+   font-style: italic;
+}
+
+html,
+body,
+#root {
+   margin: 0;
+   padding: 0;
+   min-height: 100vh;
+   width: 100%;
+}
+main,
+.App {
+   background-color: transparent !important;
+}
+
+.titulo-principal {
+   color: #800020 !important;
+   background-color: rgba(255, 255, 255, 0.85) !important;
+   display: inline-block !important;
+   padding: 10px 25px !important;
+   border-radius: 12px !important;
+   font-style: italic !important;
+   margin-top: 20px !important;
+   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3) !important;
+   text-decoration: none !important;
+}
+
+.card,
+.container.mt-5 {
+   background-color: rgba(255, 255, 255, 0.95) !important;
+   border-radius: 20px !important;
+   border: 1px solid rgba(128, 0, 32, 0.2) !important;
+
+   box-shadow:
+      0 10px 25px rgba(0, 0, 0, 0.1),
+      0 4px 10px rgba(0, 0, 0, 0.05) !important;
+
+   padding: 15px 40px !important;
+   margin: 0 auto !important;
+
+   max-width: 700px;
+   backdrop-filter: blur(5px);
+
+   position: relative !important;
+   top: 10px !important;
+
+   margin-bottom: 40px !important;
+}
+
+.card h2,
+.card h3,
+.card h4 {
+   color: #800020 !important;
+   font-weight: 700 !important;
+   border-bottom: 2px solid rgba(128, 0, 32, 0.3);
+   display: inline-block;
+   margin-bottom: 15px;
+   padding-bottom: 5px;
+}
+
+.card p,
+.card li {
+   color: #333 !important;
+   font-size: 1.1rem;
+   margin-bottom: 8px;
+}
+
+.card strong {
+   color: #000;
+   text-transform: uppercase;
+   font-size: 0.85rem;
+   letter-spacing: 0.5px;
+}
+
+.card-body {
+   padding-top: 0 !important;
+}
+
+.card-title {
+   margin-top: 0 !important;
+}
+
+.card.shadow {
+   margin-top: -30px !important;
+}
+
+.container.mt-5 {
+   margin-top: 80px !important;
+}
+
+.card.shadow {
+   position: relative !important;
+   top: -20px !important;
+
+   background-color: rgba(255, 255, 255, 0.95) !important;
+   border-radius: 20px !important;
+   margin: 0 auto !important;
+   max-width: 650px;
+   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1) !important;
+}
+
+.card-body {
+   padding-top: 10px !important;
+}
+.titulo-principal,
+h1,
+.card-title {
+   text-align: center !important;
+   display: block !important;
+   width: 100% !important;
+   margin-left: auto !important;
+   margin-right: auto !important;
+}
+
+.titulo-principal,
+.titulo-seccion {
+   background-color: rgba(255, 255, 255, 0.9) !important;
+   padding: 10px 30px !important;
+   border-radius: 15px !important;
+
+   display: table !important;
+   margin: 20px auto !important;
+
+   width: auto !important;
+   text-align: center !important;
+}
+
+.imagen-con-borde {
+   display: block !important;
+   margin: 20px auto !important;
+   max-width: 70% !important;
+   border: 3px solid #800020 !important;
+   border-radius: 15px !important;
+   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+body {
+   margin: 0;
+   padding: 0;
+   background-image: url("https://media.tenor.com/5vo_w_jDfwgAAAAe/calculation-math.png") !important;
+   background-size: auto !important;
+   background-repeat: repeat !important;
+   background-position: top left !important;
+   background-attachment: fixed !important;
+   min-height: 100vh;
+   width: 100%;
+}
+
+#root {
+   background-color: transparent !important;
+   min-height: 100vh;
+}
